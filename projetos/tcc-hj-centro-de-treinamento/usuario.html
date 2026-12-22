@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário Responsivo</title>
+    <style>
+        /* Estilo global */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #1c1c1c;
+        }
+
+        /* Botão de voltar */
+         /* Botão de voltar */
+         /* Botão de voltar */
+        .back-button {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: none;
+            border: 2px solid #179232;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .back-button:hover {
+            background-color: #179232;
+            transform: scale(1.1);
+        }
+
+        .back-button svg {
+            fill: #179232;
+            width: 20px;
+            height: 20px;
+        }
+
+        .back-button:hover svg {
+            fill: #fff;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            width: 1200px;
+            height: 550px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+            background: #fff;
+        }
+
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            width: 1200px;
+            height: 550px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+            background: #fff;
+        }
+
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            width: 1200px;
+            height: 550px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+            background: #fff;
+        }
+
+        /* Seção do formulário */
+        .form-section {
+            background: #fff;
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            box-sizing: border-box;
+        }
+
+        .form-section h2 {
+            color: #179232;
+            margin-bottom: 10px;
+            position: relative;
+            font-size: 1.8rem;
+            text-align: center;
+        }
+
+        .form-section h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: #4caf50;
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        .form-section form {
+            width: 100%;
+            max-width: 300px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .form-section label {
+            font-size: 1rem;
+            color: #4caf50;
+        }
+
+        .form-section input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #d1d5db;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .form-section input:focus {
+            border-color: #66bb6a;
+            outline: none;
+            box-shadow: 0 0 5px rgba(102, 187, 106, 0.5);
+        }
+
+        .form-section button {
+            background: linear-gradient(45deg, #4caf50, #81c784);
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s ease;
+        }
+
+        .form-section button:hover {
+            background: #388e3c;
+        }
+
+        /* Seção de informações */
+        .info-section {
+            flex: 1;
+            background: linear-gradient(45deg, #81c784, #4caf50);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: white;
+            text-align: center;
+            padding: 40px;
+            box-sizing: border-box;
+        }
+
+        .info-section h3 {
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+        }
+
+        .info-section p {
+            max-width: 300px;
+            font-size: 1rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                width: 90%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Botão de voltar -->
+    <a href="index.html" class="back-button" title="Voltar para a página inicial">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+        </svg>
+    </a>
+
+    <div class="container">
+        <!-- Seção do formulário -->
+        <div class="form-section">
+            <h2>Cadastre-se</h2>
+            <form action="bancodedados.php" method="post">
+                <label for="nome">Usuário:</label>
+                <input type="text" name="nome" id="nome" required>
+                <label for="email">E-mail:</label>
+                <input type="email" name="email" id="email" required>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+
+        <!-- Seção de informações -->
+        <div class="info-section">
+            <h3>Olá, Lutador(a)</h3>
+            <p>Informe seu nome e e-mail para começar o quiz!</p>
+        </div>
+    </div>
+</body>
+</html>

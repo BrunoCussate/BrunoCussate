@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz de Estilo de Vida Esportivo</title>
+    <link rel="stylesheet" href="stylesquiz.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo"
+        ><img src="img/logo.png" alt="logo" class="logo"
+      /></a>
+  
+      <nav>
+        <a href="index.html" class="active"> Home</a>
+        <a href="modalidades.html">Modalidades</a>
+        <a href="planos.html">Planos <span class="tag">2024</span></a>
+        <a href="galeria.html">Galeria</a>
+        <a href="https://whatsa.me/5521974768663/?t=Bem%20vindo%20a%20HJ-CT,%20confira%20nossos%20planos%20ao%20mandar%20uma%20mensagem!">Contato</a>
+      </nav>
+    </header>
+
+    <!-- Seção Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Teste de estilo de vida esportivo</h1>
+        <p>
+          Descubra como seu estilo de vida se alinha com artes marciais como
+          Jiu-Jitsu, Muay Thai e Capoeira.
+        </p>
+      </div>
+      <div class="hero-cards">
+        <div class="card">
+          <img
+            src="https://www.16personalities.com/static/images/test-header-2.svg"
+            alt="Descubra seu estilo"
+          />
+          <p>
+            Seja você mesmo e responda com honestidade para saber seu estilo.
+          </p>
+        </div>
+        <div class="card">
+          <img
+            src="https://www.16personalities.com/static/images/academy/explorers/icons/theory.svg"
+            alt="Influência na vida"
+          />
+          <p>
+            Saiba como seu estilo de vida influencia seu bem-estar e performance
+            esportiva.
+          </p>
+        </div>
+        <div class="card">
+          <img
+            src="https://www.16personalities.com/static/images/academy/analysts/exercise.svg"
+            alt="Desenvolva-se"
+          />
+          <p>Transforme-se com insights valiosos e dicas personalizadas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz -->
+    <main class="container">
+      <section id="quiz">
+        <h2>Responda o quiz abaixo:</h2>
+        <form id="quizForm" action="quizbd.php" method="post">
+          <!-- Primeira pergunta -->
+          <div class="question">
+            <h3>1. Em situações de pressão você busca:</h3>
+            <div class="scale-container">
+              <label class="scale-radio">
+                <input type="radio" name="q1" value="capoeira" />
+                <span class="circle green"></span>
+                <p>Manter o ritmo e a criatividade, mesmo nas adversidades.</p>
+              </label>
+              <label class="scale-radio">
+                <input type="radio" name="q1" value="muaythai" />
+                <span class="circle grey"></span>
+                <p>Ser direto, rápido e agressivo para resolver logo a situação.</p>
+              </label>
+              <label class="scale-radio">
+                <input type="radio" name="q1" value="jiujitsu" />
+                <span class="circle purple"></span>
+                <p>Analisar bem o ambiente e procuro encontrar uma forma estratégica de agir.</p>
+              </label>
+            </div>
+          </div>
+
+          <!-- Segunda pergunta -->
+          <div class="question">
+            <h3>2. Você se sente mais confortável em ambientes:</h3>
+            <div class="scale-container">
+              <label class="scale-radio">
+                <input type="radio" name="q2" value="capoeira" />
+                <span class="circle green"></span>
+                <p>Com muita energia, ritmo e movimento fluido.</p>
+              </label>
+              <label class="scale-radio">
+                <input type="radio" name="q2" value="muaythai" />
+                <span class="circle grey"></span>
+                <p>Com intensidade, velocidade e desafios diretos.</p>
+              </label>
+              <label class="scale-radio">
+                <input type="radio" name="q2" value="jiujitsu" />
+                <span class="circle purple"></span>
+                <p>Com foco em técnica e controle, onde a calma é essencial.</p>
+              </label>
+            </div>
+          </div>
+
+             <!-- Terceira pergunta -->
+             <div class="question">
+              <h3>3. Quando se depara com um desafio, você: </h3>
+              <div class="scale-container">
+                <label class="scale-radio">
+                  <input type="radio" name="q3" value="capoeira" />
+                  <span class="circle green"></span>
+                  <p>Se adapta e tenta encontrar uma forma criativa de superá-lo.
+                  </p>
+                </label>
+                <label class="scale-radio">
+                  <input type="radio" name="q3" value="muaythai" />
+                  <span class="circle grey"></span>
+                  <p>Parte para uma abordagem direta, procurando resolver de imediato.</p>
+                </label>
+                <label class="scale-radio">
+                  <input type="radio" name="q3" value="jiujitsu" />
+                  <span class="circle purple"></span>
+                  <p>Procura entender os detalhes e montar um plano meticuloso para enfrentar o desafio.</p>
+                </label>
+              </div>
+            </div>
+
+               <!-- Quarta pergunta -->
+          <div class="question">
+            <h3>4. Em uma luta ou competiçã você valoriza:</h3>
+            <div class="scale-container">
+              <label class="scale-radio">
+                <input type="radio" name="q4" value="capoeira" />
+                <span class="circle green"></span>
+                <p>Agilidade, flexibilidade e habilidade artística.</p>
+              </label>
+              <label class="scale-radio">
+                <input type="radio" name="q4" value="muaythai" />
+                <span class="circle grey"></span>
+                <p>Força, resistência e golpe certeiro.</p>
+              </label>
+              <label class="scale-radio">
+                <input type="radio" name="q4" value="jiujitsu" />
+                <span class="circle purple"></span>
+                <p>Técnica, paciência e a capacidade de controlar a situação.</p>
+              </label>
+            </div>
+          </div>
+
+   <!-- Quinta Pergunta -->
+   <div class="question">
+    <h3>5. Quando você está praticando alguma atividade física, você prefere:</h3>
+    <div class="scale-container">
+      <label class="scale-radio">
+        <input type="radio" name="q5" value="capoeira" />
+        <span class="circle green"></span>
+        <p>Mover-se de maneira fluida e com estilo, aproveitando a liberdade de movimento.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q5" value="muaythai" />
+        <span class="circle grey"></span>
+        <p>Executar movimentos poderosos e enérgicos que exigem força e resistência.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q5" value="jiujitsu" />
+        <span class="circle purple"></span>
+        <p>Se concentrar na precisão dos movimentos e no controle da técnica.</p>
+      </label>
+    </div>
+  </div>
+
+  <!-- Sexta Pergunta -->
+  <div class="question">
+    <h3>6. Se você tivesse que escolher uma música para treinar, seria:</h3>
+    <div class="scale-container">
+      <label class="scale-radio">
+        <input type="radio" name="q6" value="capoeira" />
+        <span class="circle green"></span>
+        <p> Algo que tenha uma batida forte, mas com um toque de liberdade e ritmo.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q6" value="muaythai" />
+        <span class="circle grey"></span>
+        <p>Uma música com batidas rápidas e fortes que inspire energia e intensidade.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q6" value="jiujitsu" />
+        <span class="circle purple"></span>
+        <p>Uma música mais calma, que permita concentração e foco no movimento.</p>
+      </label>
+    </div>
+  </div>
+
+    <!-- Sétima Pergunta -->
+    <div class="question">
+      <h3>7. Em uma situação de confronto, você prefere:</h3>
+      <div class="scale-container">
+        <label class="scale-radio">
+          <input type="radio" name="q7" value="capoeira" />
+          <span class="circle green"></span>
+          <p>Usar a agilidade para surpreender o oponente com movimentos inesperados.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q7" value="muaythai" />
+          <span class="circle grey"></span>
+          <p>Usar a força e a velocidade para dominar rapidamente a situação.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q7" value="jiujitsu" />
+          <span class="circle purple"></span>
+          <p>Usar a técnica e o controle, esperando o momento certo para agir de forma precisa.</p>
+        </label>
+      </div>
+    </div>
+
+      <!-- Oitava Pergunta -->
+   <div class="question">
+    <h3>8. Ao realizar atividades que exigem precisão e detalhe você:</h3>
+    <div class="scale-container">
+      <label class="scale-radio">
+        <input type="radio" name="q8" value="capoeira" />
+        <span class="circle green"></span>
+        <p>Gosta de explorar cada movimento, dando ênfase à leveza e fluidez.
+        </p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q8" value="muaythai" />
+        <span class="circle grey"></span>
+        <p>Executa movimentos poderosos e enérgicos que exigem força e resistência.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q8" value="jiujitsu" />
+        <span class="circle purple"></span>
+        <p>Adora focar no detalhe, estudando os ângulos e a precisão dos movimentos..</p>
+      </label>
+    </div>
+  </div>
+
+    <!-- Nona Pergunta -->
+    <div class="question">
+      <h3>9. Em relação ao trabalho em equipe você:</h3>
+      <div class="scale-container">
+        <label class="scale-radio">
+          <input type="radio" name="q9" value="capoeira" />
+          <span class="circle green"></span>
+          <p>Gosta de compartilhar energia e criatividade com os outros, criando algo em conjunto.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q9" value="muaythai" />
+          <span class="circle grey"></span>
+          <p> Prefere trabalhar sozinho, sendo responsável por suas ações e decisões.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q9" value="jiujitsu" />
+          <span class="circle purple"></span>
+          <p> Acredita que a colaboração é fundamental, e gosta de aprender com os outros.</p>
+        </label>
+      </div>
+    </div>
+
+      <!-- Décima Pergunta -->
+   <div class="question">
+    <h3>10. quando alguém tenta te impor um desafio direto você</h3>
+    <div class="scale-container">
+      <label class="scale-radio">
+        <input type="radio" name="q10" value="capoeira" />
+        <span class="circle green"></span>
+        <p>Tenta usar flexibilidade e criatividade para se adaptar à situação.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q10" value="muaythai" />
+        <span class="circle grey"></span>
+        <p>Enfrenta o desafio com coragem e determinação, usando força e velocidade.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q10" value="jiujitsu" />
+        <span class="circle purple"></span>
+        <p>Se concentrar na precisão dos movimentos e no controle da técnica.</p>
+      </label>
+    </div>
+  </div>
+
+    <!-- Décima Primeira Pergunta -->
+    <div class="question">
+      <h3>11. Qual destas opções melhor descreve a forma como você encara uma competição?</h3>
+      <div class="scale-container">
+        <label class="scale-radio">
+          <input type="radio" name="q11" value="capoeira" />
+          <span class="circle green"></span>
+          <p>Encaro com espírito leve e criativo, buscando sempre me destacar pela técnica.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q11" value="muaythai" />
+          <span class="circle grey"></span>
+          <p>Encaro como uma oportunidade para testar minha força e resistência, e gosto de vencer de forma decisiva.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q11" value="jiujitsu" />
+          <span class="circle purple"></span>
+          <p>Encaro com serenidade, buscando a melhor estratégia e aproveitando as oportunidades para me impor.</p>
+        </label>
+      </div>
+    </div>
+
+      <!-- Décima Segunda Pergunta -->
+   <div class="question">
+    <h3>12. Você se sente mais motivado por:</h3>
+    <div class="scale-container">
+      <label class="scale-radio">
+        <input type="radio" name="q12" value="capoeira" />
+        <span class="circle green"></span>
+        <p> A fluidez e a energia de movimentos espontâneos e naturais.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q12" value="muaythai" />
+        <span class="circle grey"></span>
+        <p>A sensação de poder e controle que vem com o esforço físico.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q12" value="jiujitsu" />
+        <span class="circle purple"></span>
+        <p>A sensação de precisão, controle e a calma necessária para executar movimentos técnicos.</p>
+      </label>
+    </div>
+  </div>
+
+    <!-- Décima Terceira Pergunta -->
+    <div class="question">
+      <h3>13. Quando alguém tenta te pressionar, você:</h3>
+      <div class="scale-container">
+        <label class="scale-radio">
+          <input type="radio" name="q13" value="capoeira" />
+          <span class="circle green"></span>
+          <p> Procuro transformar a pressão em uma oportunidade de me expressar criativamente.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q13" value="muaythai" />
+          <span class="circle grey"></span>
+          <p>Respondo com força e ação rápida, buscando resolver a situação o mais rápido possível.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q13" value="jiujitsu" />
+          <span class="circle purple"></span>
+          <p>Mantenho a calma e procuro entender os detalhes antes de agir.
+          </p>
+        </label>
+      </div>
+    </div>
+
+      <!-- Décima Quarta Pergunta -->
+   <div class="question">
+    <h3>14. Você se considera uma pessoa mais:</h3>
+    <div class="scale-container">
+      <label class="scale-radio">
+        <input type="radio" name="q14" value="capoeira" />
+        <span class="circle green"></span>
+        <p>Criativa, com habilidades para adaptação e improvisação.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q14" value="muaythai" />
+        <span class="circle grey"></span>
+        <p> Determinada, focada em realizar tarefas de forma eficiente e vigorosa.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q14" value="jiujitsu" />
+        <span class="circle purple"></span>
+        <p>Estratégica, que gosta de pensar antes de agir e dominar as situações.</p>
+      </label>
+    </div>
+  </div>
+
+    <!-- Décima Quinta Pergunta -->
+    <div class="question">
+      <h3>15. O que você busca em um treino físico?</h3>
+      <div class="scale-container">
+        <label class="scale-radio">
+          <input type="radio" name="q15" value="capoeira" />
+          <span class="circle green"></span>
+          <p>Movimento contínuo, que envolva muita energia e ritmo.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q15" value="muaythai" />
+          <span class="circle grey"></span>
+          <p>Executar movimentos poderosos e enérgicos que exigem força e resistência</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q15" value="jiujitsu" />
+          <span class="circle purple"></span>
+          <p>Uma prática que permita desenvolver minha habilidade técnica e concentração.
+          </p>
+        </label>
+      </div>
+    </div>
+
+      <!-- Décima Sexta Pergunta -->
+   <div class="question">
+    <h3>16. Quais são os melhores dias da semana para você treinar?</h3>
+    <div class="scale-container">
+      <label class="scale-radio">
+        <input type="radio" name="q16" value="capoeira" />
+        <span class="circle green"></span>
+        <p>Durante a semana, em dias específicos que me sinto mais focados.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q16" value="muaythai" />
+        <span class="circle grey"></span>
+        <p>Prefiro treinar nos fins de semana, quando tiver mais tempo disponível.</p>
+      </label>
+      <label class="scale-radio">
+        <input type="radio" name="q16" value="jiujitsu" />
+        <span class="circle purple"></span>
+        <p>Não tenho preferência, treino sempre que encontro uma oportunidade.</p>
+      </label>
+    </div>
+  </div>
+
+    <!-- Décima Sétima Pergunta -->
+    <div class="question">
+      <h3>17. Você prefere realizar o seu treino:</h3>
+      <div class="scale-container">
+        <label class="scale-radio">
+          <input type="radio" name="q17" value="capoeira" />
+          <span class="circle green"></span>
+          <p>De manhã, quando estou mais disposto e energizado.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q17" value="muaythai" />
+          <span class="circle grey"></span>
+          <p>No período da tarde, quando já estou aquecido e com mais energia.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q17" value="jiujitsu" />
+          <span class="circle purple"></span>
+          <p>No período da noite, quando posso relaxar e me concentrar no treino.</p>
+        </label>
+      </div>
+    </div>
+
+    <!-- Décima Oitava Pergunta -->
+    <div class="question">
+      <h3>18. Você prefere aulas:</h3>
+      <div class="scale-container">
+        <label class="scale-radio">
+          <input type="radio" name="q18" value="capoeira" />
+          <span class="circle green"></span>
+          <p>Coletivas, onde posso me motivar com a energia do grupo.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q18" value="muaythai" />
+          <span class="circle grey"></span>
+          <p>Dinâmicas, que mudam constantemente e mantêm o treino interessante.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q18" value="jiujitsu" />
+          <span class="circle purple"></span>
+          <p>Pessoas físicas, com foco totalmente em minhas necessidades e objetivos.</p>
+        </label>
+      </div>
+    </div>
+
+    <!-- Décima Nona Pergunta -->
+    <div class="question">
+      <h3>19. Como você prefere que a academia se organize em relação aos horários e estrutura?</h3>
+      <div class="scale-container">
+        <label class="scale-radio">
+          <input type="radio" name="q19" value="capoeira" />
+          <span class="circle green"></span>
+          <p>Com horários flexíveis e uma variedade de opções de aulas durante todo o dia.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q19" value="muaythai" />
+          <span class="circle grey"></span>
+          <p>Com um horário fixo e organizado, focado em treinos mais intensos e rápidos.</p>
+        </label>
+        <label class="scale-radio">
+          <input type="radio" name="q19" value="jiujitsu" />
+          <span class="circle purple"></span>
+          <p>Com uma estrutura tranquila, sem horários fixos, permitindo treinos mais personalizados.</p>
+        </label>
+      </div>
+    </div>
+
+          <!-- Botão de envio -->
+          <button type="submit">Ver resultado</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Seção Mapa Interativo -->
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4133.3845428368895!2d-43.271493342988656!3d-22.637879335110863!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x99738d8fac3be1%3A0x4a196b272e782399!2sHJ%20Centro%20de%20Treinamento!5e0!3m2!1spt-BR!2sbr!4v1725972610965!5m2!1spt-BR!2sbr"
+        width="100%"
+        height="300"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </div>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <h3>Contato</h3>
+          <p>Email: contato@cthiagojander.com</p>
+          <p>Telefone: (21) 97476-8663</p>
+        </div>
+
+        <div class="footer-newsletter">
+          <h3>Newsletter</h3>
+          <p>Inscreva-se para receber novidades!</p>
+          <form id="newsletter-form" onsubmit="registerEmail(event)">
+            <input type="email" id="email" placeholder="Seu email" required />
+            <button type="submit">Inscrever</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 CT Hiago Jander. Todos os direitos reservados.</p>
+        <ul class="social-links">
+          <li><a href="https://www.facebook.com/hiago.jander/?locale=fo_FO">Facebook</a></li>
+          <li><a href="https://www.instagram.com/hjcentrodetreinamento/">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
+</body>
+</html>
+
+<script>
+  // Função para exibir o alert de sucesso
+  function registerEmail(event) {
+    event.preventDefault(); // Impede o envio do formulário
+
+    // Obtém o e-mail inserido
+    const email = document.getElementById('email').value;
+
+    // Exibe o alert de sucesso
+    alert('E-mail registrado com sucesso! Fique atento para novidades.');
+
+    // Limpa o campo de email após o envio
+    document.getElementById('email').value = '';
+  }
+</script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

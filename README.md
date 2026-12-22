@@ -167,5 +167,3 @@ bruno@jarvis:~$ _
 <img src="./assets/footer.svg" width="100%" alt="Fim da transmissão"/>
 
 </div>
-
-</div>

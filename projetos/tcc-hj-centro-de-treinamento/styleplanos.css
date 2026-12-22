@@ -1,0 +1,477 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  border: none;
+  outline: none;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  overflow-x: hidden;
+  background-color: rgb(255, 255, 255);
+  color: white;
+}
+
+header {
+  margin-top: 0px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem 9%;
+  background-color: black;
+  filter: drop-shadow(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 3rem;
+  color: #179232;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.5s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+.tag {
+  background-color: #179232;
+  color: #000000;
+  padding: 2px 8px;
+  margin-left: 5px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: 800;
+}
+
+nav a {
+  font-size: 1.8rem;
+  color: #ffffff;
+  margin-left: 4rem;
+  font-weight: 500;
+  transition: 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+  color: #ffffff;
+  border-bottom: 3px solid #1cbe3f;
+}
+
+@media (max-width: 995px) {
+  nav {
+    position: absolute;
+    display: none;
+    top: 0;
+    right: 0;
+    width: 40%;
+    border-left: 3px solid #1cbe3f;
+    border-bottom: 3px solid #1cbe3f;
+    border-bottom-left-radius: 2rem;
+    padding: 1rem solid;
+    background-color: #161616;
+    border-top: 0.1rem solid rgba(0, 0, 0, 0.1);
+  }
+
+  nav.active {
+    display: block;
+  }
+
+  nav a {
+    display: block;
+    font-size: 2rem;
+    margin: 3rem 0;
+  }
+
+  nav a:hover,
+  nav a.active {
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border-bottom: 0.5rem solid #179232;
+  }
+}
+
+section {
+  min-height: 100vh;
+  padding: 5rem 9% 5rem;
+}
+
+.home {
+  margin-top: 10rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+ background-image: url("https://versusfightclub.com.br/wp-content/uploads/2024/01/black-and-chalkboard-wall-texture-background.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-bottom: 0;
+}
+
+/* Gradiente na seção */
+.section-gradient {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Gradiente preto para transparente */
+.section-gradient::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 400px; /* Ajuste a altura do gradiente */
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, #070000 100%);
+  pointer-events: none;
+}
+
+/* Remove gradiente em design responsivo */
+@media (max-width: 768px) {
+  .section-gradient::after {
+    display: none;
+  }
+}
+
+.home .home-content h1 {
+  font-size: 6rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+span {
+  color: #1cbe3f;
+}
+
+.home-content h3 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.home-content p {
+  font-size: 1.6rem;
+}
+
+.typing-text {
+  font-size: 34px;
+  font-weight: 600;
+  min-width: 280px;
+}
+
+.typing-text span {
+  position: relative;
+}
+
+.typing-text span::before {
+  content: "";
+  color: #1cbe3f;
+  animation: words 20s infinite;
+}
+
+.typing-text span::after {
+  content: "";
+  background-color: #00000000;
+  position: absolute;
+  width: calc(100% + 8px);
+  height: 100%;
+  border-left: 3px solid black;
+  right: -8;
+  animation: cursor 0.6s infinite;
+}
+
+@keyframes cursor {
+  to {
+    border-left: 3px solid #1cbe3f;
+  }
+}
+
+@keyframes words {
+  0%,
+  30% {
+    content: "Muay-Thai";
+  }
+  31%,
+  60% {
+    content: "Capoeira";
+  }
+  61%,
+  100% {
+    content: "Jiu-Jitsu";
+  }
+
+}
+
+@media (max-width: 1000px) {
+  .home {
+    gap: 4rem;
+  }
+}
+
+@media (max-width: 995px) {
+  .home {
+    flex-direction: column;
+  
+  }
+
+  .home .home-content h3 {
+    font-size: 2.5rem;
+  }
+
+  .home-content h1 {
+    font-size: 5rem;
+  }
+
+  .home-img img {
+    width: 70vw;
+    margin-top: 4rem;
+  }
+}
+
+.logo {
+  width: 10rem;
+  height: 10rem;
+}
+
+
+.planos-section {
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 50px 0;
+    text-align: center;
+  }
+  
+  .planos-section h1{
+    padding-top: 2.0rem;
+    color: #d31818;
+    font-size: 3.1rem;
+  }
+  
+  .planos-header h2 {
+    color: #333;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .planos-header p {
+    color: #666;
+    font-size: 16px;
+  }
+  
+  .planos-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+  }
+  
+  .plano {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+  }
+  
+  .plano:hover {
+    transform: translateY(-5px);
+  }
+  
+  .plano-image {
+    height: 180px;
+    background-size: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+  }
+  
+  
+  .plano h3 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .preco {
+    font-size: 22px;
+    color: #e53935;
+    font-weight: bold;
+  }
+  
+  .preco span {
+    font-size: 14px;
+    color: #777;
+  }
+  
+  .beneficios {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+  }
+  
+  .beneficios li {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+  }
+  
+  .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    color: #fff;
+    background-color: #e53935;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+  }
+  
+  .btn:hover {
+    background-color: #c62828;
+  }
+  
+  
+ /* Estilo da Seção do Mapa */
+ .map-section {
+  width: 100%; /* Largura total */
+  overflow: hidden; /* Remove o espaço extra se houver */
+}
+
+.map-container {
+  height: 300px; /* Altura do mapa */
+  display: flex; /* Flexbox para centralizar */
+  justify-content: center; /* Centraliza o iframe */
+  align-items: center; /* Alinha verticalmente */
+}
+
+/* Estilo do Rodapé */
+.footer {
+  background-color: #1a1a1a; /* Cor de fundo do rodapé (preto) */
+  color: #fff; /* Cor do texto (branco) */
+  padding: 2rem 0; /* Espaçamento interno */
+}
+
+.footer-container {
+  max-width: 1200px; /* Largura máxima */
+  margin: auto; /* Centraliza o container */
+}
+
+.footer-content {
+  display: flex; /* Flexbox para layout */
+  justify-content: space-between; /* Espaçamento entre colunas */
+  flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha em telas pequenas */
+  margin-bottom: 2rem; /* Espaçamento abaixo das colunas */
+}
+
+.footer-info,
+.footer-links,
+.footer-newsletter {
+  flex: 1; /* Flexibilidade para ocupar espaço igual */
+  min-width: 200px; /* Largura mínima para manter a legibilidade */
+  margin: 1rem; /* Espaçamento entre as colunas */
+}
+
+.footer-info h3,
+.footer-links h3,
+.footer-newsletter h3 {
+  color: #179232; /* Cor dos subtítulos (verde) */
+}
+
+.footer-newsletter form {
+  display: flex; /* Flexbox para o formulário */
+}
+
+.footer-newsletter input {
+  padding: 0.5rem; /* Espaçamento interno */
+  border: none; /* Remove bordas */
+  border-radius: 0.5rem 0 0 0.5rem; /* Bordas arredondadas */
+}
+
+.footer-newsletter button {
+  padding: 0.5rem 1rem; /* Espaçamento interno */
+  border: none; /* Remove bordas */
+  border-radius: 0 0.5rem 0.5rem 0; /* Bordas arredondadas */
+  background-color: #179232; /* Cor de fundo do botão (verde) */
+  color: #fff; /* Cor do texto do botão (branco) */
+  cursor: pointer; /* Cursor de ponteiro ao passar sobre o botão */
+}
+
+.footer-newsletter button:hover {
+  background-color: #145d23; /* Cor de fundo ao passar o mouse (verde mais escuro) */
+}
+
+.footer-bottom {
+  text-align: center; /* Centraliza o texto */
+  padding: 1rem 0; /* Espaçamento interno */
+}
+
+.social-links {
+  list-style-type: none; /* Remove os marcadores da lista */
+  padding: 0; /* Remove o padding da lista */
+}
+
+.social-links li {
+  display: inline; /* Exibe os itens em linha */
+  margin: 0 1rem; /* Espaçamento entre os itens */
+}
+
+.social-links a {
+  color: #fff; /* Cor dos links (branco) */
+  text-decoration: none; /* Remove o sublinhado */
+}
+
+.social-links a:hover {
+  color: #179232; /* Cor dos links ao passar o mouse (verde) */
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 60%;
+    max-width: 300px;
+    background-color: rgba(0, 0, 0, 0.9);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 99;
+  }
+
+  nav.active {
+    transform: translateX(0);
+  }
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HJ | Centro de Treinamento</title>
+    <link rel="stylesheet" href="stylegaleria.css">
+    <link rel="shortcut icon" href="/img/favicon.ico" type="image/x-icon" />
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo"
+      ><img src="img/logo.png" alt="logo" class="logo"
+    /></a>
+
+    <nav>
+      <a href="index.html" class="active"> Home</a>
+      <a href="modalidades.html">Modalidades</a>
+      <a href="planos.html">Planos <span class="tag">2024</span></a>
+      <a href="galeria.html">Galeria</a>
+      <a href="https://whatsa.me/5521974768663/?t=Bem%20vindo%20a%20HJ-CT,%20confira%20nossos%20planos%20ao%20mandar%20uma%20mensagem!">Contato</a>
+    </nav>
+  </header>
+ 
+   <section class="home section-gradient">
+    <div class="img">
+        <img decoding="async" width="820" height="936" src="https://versusfightclub.com.br/wp-content/uploads/2024/01/img_2.png" class="attachment-full size-full wp-image-27 lazyloaded" alt="" sizes="(max-width: 720px) 100vw, 720px" srcset="https://versusfightclub.com.br/wp-content/uploads/2024/01/img_2.png 720w, https://versusfightclub.com.br/wp-content/uploads/2024/01/img_2-258x300.png 258w" data-ll-status="loaded">
+    </div>
+    <div class="home-content">
+
+      <h1>Galeria <span>HJ</span></h1>
+      <h3 class="typing-text">Entre na grandeza: HJ, a melhor experiência de lutas. <span></span></h3>
+  </section>
+
+  <!-- Seção Modalidades Jiu Jitsu-->
+
+  <section class="galeria-section">
+    <div class="container">
+        <h1>ACADEMIA DE MUAYTHAI NO CENTRO DE DUQUE DE CAXIAS</h1>
+        <h3>Fotos dos treinos, seminários, eventos e sparrings</h3>
+        <div class="galeria-grid">
+            <!-- Cada imagem da galeria -->
+            <div class="galeria-item"><img src="img/1.jpg" alt="Foto 1" onclick="openModal(this)"></div>
+            <div class="galeria-item"><img src="img/2.jpg" alt="Foto 2" onclick="openModal(this)"></div>
+            <div class="galeria-item"><img src="img/3.jpg" alt="Foto 3" onclick="openModal(this)"></div>
+            <div class="galeria-item"><img src="img/4.jpg" alt="Foto 4" onclick="openModal(this)"></div>
+            <div class="galeria-item"><img src="img/5.jpg" alt="Foto 5" onclick="openModal(this)"></div>
+            <div class="galeria-item"><img src="img/6.jpg" alt="Foto 6" onclick="openModal(this)"></div>
+            <div class="galeria-item"><img src="img/7.jpg" alt="Foto 6" onclick="openModal(this)"></div>
+            <div class="galeria-item"><img src="img/8.jpg" alt="Foto 6" onclick="openModal(this)"></div>
+            <div class="galeria-item"><img src="img/9.jpg" alt="Foto 6" onclick="openModal(this)"></div>
+            <div class="galeria-item"><img src="img/10.jpg" alt="Foto 6" onclick="openModal(this)"></div>
+            <div class="galeria-item"><img src="img/11.jpg" alt="Foto 6" onclick="openModal(this)"></div>
+            <div class="galeria-item"><img src="img/12.jpg" alt="Foto 6" onclick="openModal(this)"></div>
+        </div>
+    </div>
+
+    <div class="btn-container">
+    <h3>
+      Quer fazer parte desse time? Confira nossos planos agora.
+    </h3>
+    <a href="planos.html" class="btn">Contratar Agora</a>
+    </div>
+</section>
+
+<!-- Modal para visualização ampliada -->
+<div id="modal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img class="modal-content" id="modal-img">
+    <div class="modal-controls">
+        <button class="prev" onclick="prevImage()">&#10094;</button>
+        <button class="next" onclick="nextImage()">&#10095;</button>
+    </div>
+</div>
+
+  
+  
+  
+  <!-- Seção Mapa Interativo -->
+  
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4133.3845428368895!2d-43.271493342988656!3d-22.637879335110863!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x99738d8fac3be1%3A0x4a196b272e782399!2sHJ%20Centro%20de%20Treinamento!5e0!3m2!1spt-BR!2sbr!4v1725972610965!5m2!1spt-BR!2sbr"
+      width="100%"
+      height="300"
+      style="border: 0"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <h3>Contato</h3>
+          <p>Email: contato@cthiagojander.com</p>
+          <p>Telefone: (21) 97476-8663</p>
+        </div>
+
+        <div class="footer-newsletter">
+          <h3>Newsletter</h3>
+          <p>Inscreva-se para receber novidades!</p>
+          <form id="newsletter-form" onsubmit="registerEmail(event)">
+            <input type="email" id="email" placeholder="Seu email" required />
+            <button type="submit">Inscrever</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 CT Hiago Jander. Todos os direitos reservados.</p>
+        <ul class="social-links">
+          <li><a href="https://www.facebook.com/hiago.jander/?locale=fo_FO">Facebook</a></li>
+          <li><a href="https://www.instagram.com/hjcentrodetreinamento/">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
+</body>
+</html>
+
+<script>
+  // Função para exibir o alert de sucesso
+  function registerEmail(event) {
+    event.preventDefault(); // Impede o envio do formulário
+
+    // Obtém o e-mail inserido
+    const email = document.getElementById('email').value;
+
+    // Exibe o alert de sucesso
+    alert('E-mail registrado com sucesso! Fique atento para novidades.');
+
+    // Limpa o campo de email após o envio
+    document.getElementById('email').value = '';
+  }
+</script>
+
+<script>let currentIndex = 0;
+  const images = document.querySelectorAll(".galeria-item img");
+  const modal = document.getElementById("modal");
+  const modalImg = document.getElementById("modal-img");
+  
+  // Abre o modal e exibe a imagem clicada
+  function openModal(img) {
+      currentIndex = Array.from(images).indexOf(img);
+      modal.style.display = "block";
+      modalImg.src = img.src;
+  }
+  
+  // Fecha o modal
+  function closeModal() {
+      modal.style.display = "none";
+  }
+  
+  // Exibe a próxima imagem
+  function nextImage() {
+      currentIndex = (currentIndex + 1) % images.length;
+      modalImg.src = images[currentIndex].src;
+  }
+  
+  // Exibe a imagem anterior
+  function prevImage() {
+      currentIndex = (currentIndex - 1 + images.length) % images.length;
+      modalImg.src = images[currentIndex].src;
+  }
+  
+  // Fecha o modal ao clicar fora da imagem
+  modal.addEventListener("click", (e) => {
+      if (e.target === modal) {
+          closeModal();
+      }
+  });</script>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Sistema iniciado: BRUNO CUSSATE">
+<style>
+text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+.b{fill:#7ee7ff;font-size:16px;animation:in .4s ease both}
+.n{font-size:58px;font-weight:700;letter-spacing:6px;fill:#f2fbff;animation:in 1s 2.7s ease both}
+.r{fill:#ff2bd6;font-size:18px;letter-spacing:4px;animation:in 1s 3.2s ease both}
+.load{transform-origin:60px 0;animation:load 2.6s .3s ease-out both}
+.s1,.s2,.s3{transform-origin:990px 180px;animation:spin 14s linear infinite}
+.s2{animation:spin 9s linear infinite reverse}
+.s3{animation-duration:5s}
+.pulse{animation:pulse 2s ease-in-out infinite}
+.scan{animation:scan 5s linear infinite}
+@keyframes in{from{opacity:0;transform:translateX(-12px)}to{opacity:1}}
+@keyframes load{from{transform:scaleX(0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{opacity:.35}}
+@keyframes scan{from{transform:translateY(-10px)}to{transform:translateY(370px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="360" rx="16" fill="#060a14"/>
+<g stroke="#00e5ff" stroke-opacity=".07" fill="none"><path d="M0 0V360"/><path d="M40 0V360"/><path d="M80 0V360"/><path d="M120 0V360"/><path d="M160 0V360"/><path d="M200 0V360"/><path d="M240 0V360"/><path d="M280 0V360"/><path d="M320 0V360"/><path d="M360 0V360"/><path d="M400 0V360"/><path d="M440 0V360"/><path d="M480 0V360"/><path d="M520 0V360"/><path d="M560 0V360"/><path d="M600 0V360"/><path d="M640 0V360"/><path d="M680 0V360"/><path d="M720 0V360"/><path d="M760 0V360"/><path d="M800 0V360"/><path d="M840 0V360"/><path d="M880 0V360"/><path d="M920 0V360"/><path d="M960 0V360"/><path d="M1000 0V360"/><path d="M1040 0V360"/><path d="M1080 0V360"/><path d="M1120 0V360"/><path d="M1160 0V360"/><path d="M1200 0V360"/><path d="M0 0H1200"/><path d="M0 40H1200"/><path d="M0 80H1200"/><path d="M0 120H1200"/><path d="M0 160H1200"/><path d="M0 200H1200"/><path d="M0 240H1200"/><path d="M0 280H1200"/><path d="M0 320H1200"/><path d="M0 360H1200"/></g>
+<path d="M24 60V24H60M1140 24H1176V60M1176 300V336H1140M60 336H24V300" stroke="#00e5ff" stroke-width="3" fill="none"/>
+<text x="60" y="54" font-size="13" fill="#5b7c99" letter-spacing="3">J.A.R.V.I.S. // BOOT SEQUENCE v4.0</text>
+<text class="b" style="animation-delay:0.3s" x="60" y="92">&gt; inicializando núcleo neural ........ OK</text><text class="b" style="animation-delay:0.9s" x="60" y="118">&gt; carregando módulos de código ....... OK</text><text class="b" style="animation-delay:1.5s" x="60" y="144">&gt; sincronizando repositórios ......... OK</text><text class="b" style="animation-delay:2.1s" x="60" y="170">&gt; acesso concedido. bem-vindo.</text>
+<text class="n" x="60" y="256">BRUNO CUSSATE</text>
+<text class="r" x="62" y="290">ANÁLISE DE DADOS // AUTOMAÇÃO</text>
+<rect x="60" y="312" width="640" height="4" fill="#14283d"/>
+<rect class="load" x="60" y="312" width="640" height="4" fill="#00e5ff"/>
+<g fill="none" stroke="#00e5ff">
+<circle class="s1" cx="990" cy="180" r="120" stroke-width="2" stroke-dasharray="4 14"/>
+<circle class="s2" cx="990" cy="180" r="96" stroke-width="8" stroke-opacity=".7" stroke-dasharray="150 50"/>
+<circle class="s3" cx="990" cy="180" r="70" stroke="#ff2bd6" stroke-width="3" stroke-dasharray="90 60"/>
+<circle class="pulse" cx="990" cy="180" r="42" stroke-width="2"/>
+</g>
+<circle class="pulse" cx="990" cy="180" r="20" fill="#00e5ff"/>
+<rect class="scan" width="1200" height="2" fill="#00e5ff" opacity=".18"/>
+</svg>

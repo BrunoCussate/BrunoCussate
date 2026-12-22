@@ -1,0 +1,154 @@
+/* teste.css */
+
+/* Reset básico */
+body, h1, h2, h3, p, ul, li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: 'Arial', sans-serif;
+  box-sizing: border-box;
+}
+
+.back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: none;
+  border: 2px solid #000000;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #ffffff00;
+  transform: scale(1.1);
+}
+
+.back-button svg {
+  fill: #000000;
+  width: 20px;
+  height: 20px;
+}
+
+.back-button:hover svg {
+  fill: #ffffff;
+}
+
+/* Corpo da página */
+body {
+  background: linear-gradient(180deg, #6c6f72, #111111); /* Degradê em cinza escuro e grafite */
+  color: #ecf0f1;
+  font-size: 16px;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+
+/* Container principal */
+main.container {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 40px;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Estilo do título e parágrafo */
+.result-container h2 {
+  font-size: 2rem;
+  color: #447c44; /* Cor verde mais suave */
+  margin-bottom: 10px;
+}
+
+.result-container p {
+  font-size: 1.2rem;
+  color: #7f8c8d;
+  margin-bottom: 20px;
+}
+
+/* Lista de resultados */
+.result-container ul {
+  margin: 20px 0;
+  padding: 0;
+  text-align: left;
+}
+
+.result-container ul li {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.result-container strong {
+  color: #447c44;
+  font-weight: bold;
+}
+
+/* Efeito hover */
+.result-container ul li:hover {
+  color: #447c44;
+  font-weight: bold;
+}
+
+li{
+  text-align: center;
+}
+
+/* Estilo do botão de planos */
+.btn-planos {
+  display: inline-block;
+  background-color: #2a912a; /* Cor chamativa para o botão */
+  color: #fff;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  text-decoration: none;
+  border-radius: 5px;
+  text-align: center;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-planos:hover {
+  background-color: #51a848; /* Cor mais escura ao passar o mouse */
+}
+
+
+/* Responsividade */
+@media (max-width: 768px) {
+  header h1 {
+      font-size: 2rem;
+  }
+
+  .result-container h2 {
+      font-size: 1.5rem;
+  }
+
+  .result-container ul li {
+      font-size: 0.9rem;
+  }
+
+  button {
+      font-size: 1rem;
+      padding: 10px 25px;
+  }
+}
