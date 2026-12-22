@@ -2,11 +2,10 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Sequência de inicialização do sistema"/>
 
-<a href="https://github.com/SEU_USUARIO"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+SEU+NOME;Desenvolvedor+Full+Stack;Explorando+IA+e+automa%C3%A7%C3%A3o;Transformando+caf%C3%A9+em+sistemas" alt="Apresentação animada"/></a>
+<a href="#-projetos-em-destaque"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+o+Bruno+Cussate;An%C3%A1lise+de+dados+e+automa%C3%A7%C3%A3o;Ci%C3%AAncia+de+Dados+e+IA;Python+%7C+SQL+%7C+Machine+Learning" alt="Apresentação animada"/></a>
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff9c?style=flat-square&labelColor=060a14" alt="Status online"/>
 <img src="https://img.shields.io/badge/MODO-CONSTRUINDO-ff2bd6?style=flat-square&labelColor=060a14" alt="Modo construindo"/>
-<img src="https://img.shields.io/github/followers/SEU_USUARIO?style=flat-square&label=SEGUIDORES&color=00e5ff&labelColor=060a14" alt="Seguidores"/>
 
 </div>
 
@@ -16,14 +15,15 @@
 
 ```yaml
 identidade:
-  nome: SEU NOME
-  funcao: Desenvolvedor Full Stack
-  base: Brasil
-foco:
-  - aplicações web rápidas e bem desenhadas
-  - inteligência artificial aplicada
-  - automação de tarefas repetitivas
-filosofia: "Código claro hoje, menos incêndio amanhã."
+  nome: Bruno Cussate da Silva
+  foco: Análise de dados e automação
+  formacao: Bacharelado em Ciência de Dados e IA (UVA, cursando)
+  tecnico: Técnico em Informática (CIOB, 2024)
+  base: Duque de Caxias - RJ
+experiencia:
+  - "Centro de Operações Logísticos de Manutenção: auxiliar de TI, relatórios e ordens de serviço"
+  - "AQF Sistemas (estágio): manutenção de computadores, notebooks e videogames"
+diferencial: Vivência em hardware, redes e suporte aplicada a problemas de dados
 ```
 
 <br/>
@@ -32,13 +32,15 @@ filosofia: "Código claro hoje, menos incêndio amanhã."
 
 <div align="center">
 
-**Linguagens e front-end**
+**Dados e automação**
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nextjs,tailwind&theme=dark" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Next.js e Tailwind"/>
+<img src="https://skillicons.dev/icons?i=py,sklearn,mysql&theme=dark" alt="Python, scikit-learn e MySQL"/>
 
-**Back-end, dados e nuvem**
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
 
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,mongodb,redis,docker,aws,vercel&theme=dark" alt="Node.js, FastAPI, PostgreSQL, MongoDB, Redis, Docker, AWS e Vercel"/>
+**Web**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php&theme=dark" alt="HTML, CSS, JavaScript e PHP"/>
 
 </div>
 
@@ -48,11 +50,13 @@ filosofia: "Código claro hoje, menos incêndio amanhã."
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,linux,figma,postman&theme=dark" alt="VS Code, Git, GitHub, Linux, Figma e Postman"/>
+<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" alt="VS Code, Git e GitHub"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Figma-7b2cbf?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/> <img src="https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/> <img src="https://img.shields.io/badge/Notion-111111?style=for-the-badge&logo=notion&logoColor=white" alt="Notion"/>
+<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP"/> <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" alt="phpMyAdmin"/> <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js"/>
+
+**Suporte e infraestrutura:** manutenção preventiva e corretiva, hardware, redes locais, sistemas operacionais e impressoras de rede.
 
 </div>
 
@@ -62,50 +66,41 @@ filosofia: "Código claro hoje, menos incêndio amanhã."
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" align="center">
 
-### 🤖 Projeto 1
+### ⭐ TCC · HJ Centro de Treinamento
 
-Assistente virtual que entende comandos em linguagem natural e executa tarefas do dia a dia.
+<img src="./projetos/tcc-hj-centro-de-treinamento/img/logo.png" width="90" alt="Logo HJ Centro de Treinamento"/>
 
-<img src='https://img.shields.io/badge/Python-0d1b2a?style=flat-square&labelColor=060a14' alt='Python'/> <img src='https://img.shields.io/badge/FastAPI-0d1b2a?style=flat-square&labelColor=060a14' alt='FastAPI'/> <img src='https://img.shields.io/badge/IA-0d1b2a?style=flat-square&labelColor=060a14' alt='IA'/>
+Site para um centro de lutas de Duque de Caxias, com modalidades, planos, galeria e um **quiz que indica a arte marcial** mais alinhada ao visitante, com resultado em gráfico e registro em banco de dados.
 
-<a href="https://github.com/SEU_USUARIO/PROJETO_1"><img src="https://img.shields.io/badge/ABRIR_REPOSIT%C3%93RIO-00e5ff?style=for-the-badge&logo=github&logoColor=060a14" alt="Abrir repositório do projeto 1"/></a>
+<img src='https://img.shields.io/badge/HTML-0d1b2a?style=flat-square' alt='HTML'/> <img src='https://img.shields.io/badge/CSS-0d1b2a?style=flat-square' alt='CSS'/> <img src='https://img.shields.io/badge/JavaScript-0d1b2a?style=flat-square' alt='JavaScript'/> <img src='https://img.shields.io/badge/PHP-0d1b2a?style=flat-square' alt='PHP'/> <img src='https://img.shields.io/badge/MariaDB-0d1b2a?style=flat-square' alt='MariaDB'/> <img src='https://img.shields.io/badge/Chart.js-0d1b2a?style=flat-square' alt='Chart.js'/>
 
-</td>
-<td width="50%" valign="top">
-
-### 📊 Projeto 2
-
-Painel em tempo real para acompanhar métricas, com alertas e visualizações interativas.
-
-<img src='https://img.shields.io/badge/React-0d1b2a?style=flat-square&labelColor=060a14' alt='React'/> <img src='https://img.shields.io/badge/TypeScript-0d1b2a?style=flat-square&labelColor=060a14' alt='TypeScript'/> <img src='https://img.shields.io/badge/PostgreSQL-0d1b2a?style=flat-square&labelColor=060a14' alt='PostgreSQL'/>
-
-<a href="https://github.com/SEU_USUARIO/PROJETO_2"><img src="https://img.shields.io/badge/ABRIR_REPOSIT%C3%93RIO-00e5ff?style=for-the-badge&logo=github&logoColor=060a14" alt="Abrir repositório do projeto 2"/></a>
+<a href="./projetos/tcc-hj-centro-de-treinamento"><img src="https://img.shields.io/badge/ABRIR_PROJETO-00e5ff?style=for-the-badge&logo=github&logoColor=060a14" alt="Abrir o TCC"/></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ Projeto 3
+### 🧠 Classificação de reclamações
 
-Ferramenta de linha de comando que automatiza a configuração de novos projetos.
+Roteamento automático de reclamações em 5 categorias com TF-IDF e Regressão Logística: **92,95% de acurácia** na validação.
 
-<img src='https://img.shields.io/badge/Node.js-0d1b2a?style=flat-square&labelColor=060a14' alt='Node.js'/> <img src='https://img.shields.io/badge/CLI-0d1b2a?style=flat-square&labelColor=060a14' alt='CLI'/> <img src='https://img.shields.io/badge/Docker-0d1b2a?style=flat-square&labelColor=060a14' alt='Docker'/>
+<img src='https://img.shields.io/badge/Python-0d1b2a?style=flat-square' alt='Python'/> <img src='https://img.shields.io/badge/pandas-0d1b2a?style=flat-square' alt='pandas'/> <img src='https://img.shields.io/badge/scikit--learn-0d1b2a?style=flat-square' alt='scikit--learn'/>
 
-<a href="https://github.com/SEU_USUARIO/PROJETO_3"><img src="https://img.shields.io/badge/ABRIR_REPOSIT%C3%93RIO-00e5ff?style=for-the-badge&logo=github&logoColor=060a14" alt="Abrir repositório do projeto 3"/></a>
+<a href="./projetos/pnl-reclamacoes"><img src="https://img.shields.io/badge/ABRIR_PROJETO-00e5ff?style=for-the-badge&logo=github&logoColor=060a14" alt="Abrir o projeto de PLN"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🌐 Projeto 4
+### 🔧 AQF Sistemas
 
-Aplicação web responsiva, com autenticação, API própria e deploy contínuo.
+CRUD de ordens de serviço para assistência técnica, com validação, relatórios e persistência.
 
-<img src='https://img.shields.io/badge/Next.js-0d1b2a?style=flat-square&labelColor=060a14' alt='Next.js'/> <img src='https://img.shields.io/badge/Tailwind-0d1b2a?style=flat-square&labelColor=060a14' alt='Tailwind'/> <img src='https://img.shields.io/badge/Vercel-0d1b2a?style=flat-square&labelColor=060a14' alt='Vercel'/>
+<img src='https://img.shields.io/badge/Python-0d1b2a?style=flat-square' alt='Python'/> <img src='https://img.shields.io/badge/JSON-0d1b2a?style=flat-square' alt='JSON'/> <img src='https://img.shields.io/badge/Jupyter-0d1b2a?style=flat-square' alt='Jupyter'/>
 
-<a href="https://github.com/SEU_USUARIO/PROJETO_4"><img src="https://img.shields.io/badge/ABRIR_REPOSIT%C3%93RIO-00e5ff?style=for-the-badge&logo=github&logoColor=060a14" alt="Abrir repositório do projeto 4"/></a>
+<a href="./projetos/aqf-sistemas"><img src="https://img.shields.io/badge/ABRIR_PROJETO-00e5ff?style=for-the-badge&logo=github&logoColor=060a14" alt="Abrir o AQF Sistemas"/></a>
 
 </td>
 </tr>
@@ -116,14 +111,14 @@ Aplicação web responsiva, com autenticação, API própria e deploy contínuo.
 ## `//` OBJETIVOS ATUAIS
 
 ```console
-jarvis@SEU_USUARIO:~$ ./objetivos.sh --status
+bruno@jarvis:~$ ./objetivos.sh --status
 
-[EM CURSO]  Aprofundar em IA generativa e agentes   ███████░░░  70%
-[EM CURSO]  Contribuir com projetos open source     ████░░░░░░  40%
-[EM CURSO]  Dominar arquitetura em nuvem            █████░░░░░  50%
-[NA FILA ]  Lançar um produto próprio               ██░░░░░░░░  20%
+[EM CURSO]  Concluir o bacharelado em Ciência de Dados e IA
+[EM CURSO]  Aprofundar análise de dados com Python e SQL
+[EM CURSO]  Automatizar relatórios e rotinas repetitivas
+[PRÓXIMO ]  Atuar profissionalmente com dados e automação
 
-jarvis@SEU_USUARIO:~$ _
+bruno@jarvis:~$ _
 ```
 
 <br/>
@@ -163,13 +158,14 @@ jarvis@SEU_USUARIO:~$ _
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/SEU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="https://instagram.com/SEU_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-<a href="https://SEU_SITE"><img src="https://img.shields.io/badge/Portf%C3%B3lio-7b2cbf?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/></a>
+<a href="https://www.linkedin.com/in/bruno-cussate-108a28346"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/bruno.csst"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="mailto:contato.bruno.cussate@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
 
 <br/><br/>
 
 <img src="./assets/footer.svg" width="100%" alt="Fim da transmissão"/>
+
+</div>
 
 </div>
