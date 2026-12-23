@@ -123,36 +123,6 @@ bruno@jarvis:~$ _
 
 <br/>
 
-## `//` TELEMETRIA
-
-<div align="center">
-
-<img src="./profile/stats.svg" width="49%" alt="Estatísticas do GitHub"/>
-<img src="./profile/top-langs.svg" width="41%" alt="Linguagens mais usadas"/>
-
-<img src="./profile/streak.svg" width="70%" alt="Sequência de contribuições"/>
-
-<img src="./profile/activity.svg" width="100%" alt="Gráfico de atividade"/>
-
-</div>
-
-<br/>
-
-## `//` TROFÉUS
-
-<div align="center">
-<img src="./profile/trophies.svg" width="100%" alt="Troféus do GitHub"/>
-</div>
-
-<br/>
-
-## `//` MATRIZ DE CONTRIBUIÇÕES
-
-<div align="center">
-<img src="./dist/snake.svg" width="100%" alt="Cobra percorrendo o gráfico de contribuições"/>
-</div>
-
-<br/>
 
 ## `//` CONEXÕES
 
